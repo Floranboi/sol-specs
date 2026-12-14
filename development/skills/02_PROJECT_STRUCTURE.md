@@ -10,8 +10,8 @@
 - `sol-android/` — Android application; no implementation files yet.
 - `sol-web/` — web application; no implementation files yet.
 - `sol-specs/` — requirements, research instructions, git/release rules, and skills.
-- `sol-specs/skills/` — operator knowledge generated from verified evidence.
-- `db-design-choices.md` — canonical offline-first database rationale.
+- `sol-specs/development/skills/` — operator knowledge generated from verified evidence.
+- `sol-specs/design/db-design-choices.md` — canonical offline-first database rationale.
 - `handoff.md` — handoff procedure and document format.
 
 ## Where code goes
@@ -20,11 +20,11 @@
 - Android-only behavior: `sol-android/`.
 - Shared transport, authentication, server-side authorization, and sync: `sol-api/`.
 - Schema contract mirrored across clients and server: update database skill and specs together.
-- Cross-repository release rules: `sol-specs/git-guidelines.md` and 10/14 skills.
+- Cross-repository release rules: `sol-specs/development/git-guidelines.md` and 10/14 skills.
 
 ## Must not go here
 
-Do not put API implementation, Android source, or web source in `sol-specs/`. Do not duplicate database policy in implementation comments where `db-design-choices.md` is the canonical explanation.
+Do not put API implementation, Android source, or web source in `sol-specs/`. Do not duplicate database policy in implementation comments where `sol-specs/design/db-design-choices.md` is the canonical explanation.
 
 ## Naming
 

@@ -44,4 +44,4 @@ Likely causes:
 3. Migration ran after code first read the new column.
 4. Backfill touched every row instead of only `NULL` values.
 
-Useful check: test from the previous release database plus a fresh install; see `db-design-choices.md` §9.
+Useful check: test from the previous release database plus a fresh install; see `sol-specs/design/db-design-choices.md` §9.

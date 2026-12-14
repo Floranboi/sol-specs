@@ -2,7 +2,7 @@
 
 **Purpose:** Apply the offline-first, UUID-native persistence rules.
 
-**Confidence note:** verified against `db-design-choices.md` on 2026-11-23. Supabase migrations and live schema are absent.
+**Confidence note:** verified against `sol-specs/design/db-design-choices.md` on 2026-11-23. Supabase migrations and live schema are absent.
 
 ## Identity
 

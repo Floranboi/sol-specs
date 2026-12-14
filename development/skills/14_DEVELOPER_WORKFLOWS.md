@@ -7,7 +7,7 @@
 ## Setup
 
 1. Clone the ecosystem repositories and open the parent workspace.
-2. Read `AGENTS.md` files and `sol-specs/git-guidelines.md`.
+2. Read `AGENTS.md` files and `sol-specs/development/git-guidelines.md`.
 3. The implementation repositories currently contain no setup manifests. Before running an app, create and document the real package/build configuration, environment variable names, database migration command, test command, and local seed.
 
 ## Add a synchronized table

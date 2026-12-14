@@ -10,7 +10,7 @@ Not implemented or documented in the workspace; do not assume JSON shape or stat
 
 ## Route inventory
 
-No routes can be verified. Google Sign-In is a stated requirement in `sol-specs/business-logic-v1.0.md`, but provider setup and callback endpoints are unspecified.
+No routes can be verified. Google Sign-In is a stated requirement in `sol-specs/analysis/business-logic-v1.0.md`, but provider setup and callback endpoints are unspecified.
 
 ## Adding an endpoint
 

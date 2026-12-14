@@ -7,7 +7,7 @@
 ## 1. Silent sync loss — plausible reconstruction, low confidence
 
 **What happened:** a local mutation changes data but leaves `updated_at` or `synchronized_at` inconsistent.
-**Why:** sync cleanliness depends on the exact distinction documented in `db-design-choices.md` §6.
+**Why:** sync cleanliness depends on the exact distinction documented in `sol-specs/design/db-design-choices.md` §6.
 **How found:** row remains dirty or clean despite server mismatch; requires runtime logs to confirm.
 **Fix:** bump `updated_at` on every local mutation and let sync exclusively maintain `synchronized_at`; add a dirty-versus-server diagnostic.
 **Lesson:** see 04 #2 and 05 “Row never syncs.”

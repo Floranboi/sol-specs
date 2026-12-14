@@ -354,7 +354,7 @@ CREATE INDEX IF NOT EXISTS idx_note_workspace ON note (workspace_uuid);
 - **Forward migrations** alter an existing deployed schema one step at a time and bump `PATCH`:
   `v1.0.0` → `v1.0.1` → `v1.0.2`. Every migration is an immutable, idempotent file that is not
   applied again after deployment.
-- Snapshot files live in `db-schema/`. `db-schema/v1.0.0.sql` is the MVP baseline, not a migration
+- Snapshot files live in `design/db-schema/`. `design/db-schema/v1.0.0.sql` is the MVP baseline, not a migration
   record for an already-populated environment.
 - Never replay a full snapshot over a live database where forward migrations already landed.
 - Record the prior schema version, migration filename, change reason, and resulting patch version.

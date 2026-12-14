@@ -2,7 +2,7 @@
 
 **Purpose:** Prevent cross-module drift for schema, sync, and release changes.
 
-**Confidence note:** verified against `db-design-choices.md` and `git-guidelines.md` on 2026-11-23.
+**Confidence note:** verified against `sol-specs/design/db-design-choices.md` and `sol-specs/development/git-guidelines.md` on 2026-11-23.
 
 ## Lockstep sets
 

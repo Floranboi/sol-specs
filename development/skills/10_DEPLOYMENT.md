@@ -2,7 +2,7 @@
 
 **Purpose:** Release code through the ecosystem's maturity gates without mismatched builds or mutable tags.
 
-**Confidence note:** verified against `sol-specs/git-guidelines.md` on 2026-11-23. No CI or deployment scripts exist.
+**Confidence note:** verified against `sol-specs/development/git-guidelines.md` on 2026-11-23. No CI or deployment scripts exist.
 
 ## Release order
 

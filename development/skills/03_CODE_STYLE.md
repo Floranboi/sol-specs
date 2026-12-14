@@ -28,4 +28,4 @@ No implementation convention is available. Safety baseline:
 
 ## Commit conventions
 
-Follow `sol-specs/git-guidelines.md`: `scope: Imperative summary`, 50 characters or fewer. Specification commits use `code-name-specs/<kind-or-feature>:`. AI agents must not be commit authors.
+Follow `sol-specs/development/git-guidelines.md`: `scope: Imperative summary`, 50 characters or fewer. Specification commits use `code-name-specs/<kind-or-feature>:`. AI agents must not be commit authors.

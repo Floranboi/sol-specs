@@ -2,7 +2,7 @@
 
 **Purpose:** Read this first to understand the intended ecosystem model and boundaries.
 
-**Confidence note:** verified against `AGENTS.md`, component instructions, specifications, and `db-design-choices.md` on 2026-11-23. No implementation source was present.
+**Confidence note:** verified against `AGENTS.md`, component instructions, specifications, and `sol-specs/design/db-design-choices.md` on 2026-11-23. No implementation source was present.
 
 ## Model
 
@@ -15,7 +15,7 @@ SOL is a four-repository ecosystem: a web front end, an Android app, a Supabase/
 | `sol-web/` | Regulatory-compliance front end | `sol-web/AGENTS.md` |
 | `sol-android/` | Android client | `sol-android/AGENTS.md` |
 | `sol-api/` | Communication between Supabase/Postgres and clients | `sol-api/AGENTS.md` |
-| `sol-specs/` | Product logic and cross-repository process rules | `sol-specs/AGENTS.md`, `business-logic-v1.0.md`, `git-guidelines.md` |
+| `sol-specs/` | Product logic and cross-repository process rules | `sol-specs/AGENTS.md`, `sol-specs/analysis/business-logic-v1.0.md`, `sol-specs/development/git-guidelines.md` |
 
 ## Data flow
 
@@ -27,7 +27,7 @@ SOL is a four-repository ecosystem: a web front end, an Android app, a Supabase/
 
 ## Hard boundaries
 
-- Clients never own or send server surrogate `id` values: see `db-design-choices.md` §2.
+- Clients never own or send server surrogate `id` values: see `sol-specs/design/db-design-choices.md` §2.
 - Clients send actor and ownership fields only through the server session allowlist: §4.
 - Normal reads exclude `archived_at IS NOT NULL` rows; pull must include tombstones: §5.
 - Dirty client rows are not overwritten by pull: §6.

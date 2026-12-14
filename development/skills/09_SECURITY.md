@@ -15,7 +15,7 @@
 
 ## Authentication
 
-Google Sign-In is required by `sol-specs/business-logic-v1.0.md`. Provider configuration, session format, and refresh behavior are unimplemented and must not be assumed.
+Google Sign-In is required by `sol-specs/analysis/business-logic-v1.0.md`. Provider configuration, session format, and refresh behavior are unimplemented and must not be assumed.
 
 ## Authorization layers
 
