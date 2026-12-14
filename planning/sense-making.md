@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web-based Compliance Operations Platform using Offline-First Synchronization for Distributed Teams
+TEAM: SOL team
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"In 2024, 2.6 billion people remained offline, and only 27% of residents in low-income countries used the Internet.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,4,2,4
+Social,"Internet use reached 83% among urban residents but 48% among rural residents in 2024; the Asia-Pacific gap widened slightly.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,4,2,4
+Social,"In 2024, 70% of men used the Internet versus 65% of women; the global gender-parity score was 0.94.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",4,3,2,3
+Social,"World Bank data put Philippine Internet use at 67.3% of the population in 2024, so access cannot be assumed for every team member.","World Bank. (n.d.). Individuals using the Internet (% of population)-Philippines (IT.NET.USER.ZS). World Development Indicators. https://api.worldbank.org/v2/country/PHL/indicator/IT.NET.USER.ZS?format=json",5,4,2,4
+Social,"ITU reports wide disparities in users' ICT skillsets and comparable skills data from only 40 countries, so proficiency is uneven and poorly measured.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",4,4,3,3
+Technological,"Conflict-free replicated data types can make replicas converge without coordination, so offline clients need explicit merge semantics for concurrent edits.","Shapiro, M., Preguiça, N., Baquero, C., & Zawirski, M. (2011). Conflict-free replicated data types (Research Report RR-7687). INRIA. https://inria.hal.science/inria-00609399",5,5,3,5
+Technological,"Enterprise mobile devices access sensitive data and need security management across deployment, use, and disposal.","Howell, G., Franklin, J., Sritapan, V., Souppaya, M., & Scarfone, K. (2023). Guidelines for managing the security of mobile devices in the enterprise (NIST SP 800-124 Rev. 2). https://doi.org/10.6028/NIST.SP.800-124r2",5,5,3,5
+Technological,"Zero-trust architecture rejects implicit trust based only on network location or asset ownership and focuses controls on users, assets, and resources.","Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). Zero trust architecture (NIST SP 800-207). https://doi.org/10.6028/NIST.SP.800-207",5,5,3,5
+Technological,"Authentication requirements vary by assurance level, so identity controls should match the risk of each account and transaction.","Temoshok, D., Fenton, J., Choong, Y.-Y., Lefkovitz, N., Regenscheid, A., Galluzzo, R., & Richer, J. (2025). Digital identity guidelines: Authentication and authenticator management (NIST SP 800-63B-4). https://doi.org/10.6028/NIST.SP.800-63b-4",5,5,3,5
+Technological,"NIST's secure-development practices aim to reduce software vulnerability risk across an organization's development processes.","Scarfone, K., Souppaya, M., & Dodson, D. (2022). Secure software development framework (SSDF) version 1.1 (NIST SP 800-218). https://doi.org/10.6028/NIST.SP.800-218",5,5,3,4
+Economic,"Digitalization can help SMEs improve performance and innovation, raise productivity, and compete more evenly with larger firms.","OECD. (2021). The digital transformation of SMEs. OECD Publishing. https://doi.org/10.1787/bdb9256a-en",5,5,3,4
+Economic,"SMEs face high sunk costs, financing gaps, skill shortages, and uncertainty that obstruct digital transformation.","OECD. (2021). The digital transformation of SMEs. OECD Publishing. https://doi.org/10.1787/bdb9256a-en",5,5,3,4
+Economic,"Digitalization's benefits may accrue mainly to early adopters, widening inequalities among people, places, and businesses.","OECD. (2021). The digital transformation of SMEs. OECD Publishing. https://doi.org/10.1787/bdb9256a-en",4,4,3,3
+Economic,"Data gathered for one purpose can create broader economic and social value, but much of that value remains untapped.","World Bank. (2021). World development report 2021: Data for better lives. https://www.worldbank.org/en/publication/wdr2021",4,4,3,3
+Economic,"In low-income economies, fixed broadband can cost nearly one-third of average income, making reliable connectivity a material operating cost.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",4,4,2,4
+Environmental,"Data centers used 415 TWh of electricity in 2024, about 1.5% of global electricity consumption.","International Energy Agency. (2025). Energy and AI. https://www.iea.org/reports/energy-and-ai",3,3,3,2
+Environmental,"Global data-center electricity consumption is projected to exceed 1,000 TWh by 2030, increasing pressure to manage digital-service energy demand.","International Energy Agency. (2025). Energy and AI. https://www.iea.org/reports/energy-and-ai",3,3,3,2
+Environmental,"The world generated 62 million tonnes of e-waste in 2022, an 82% increase from 2010.","International Telecommunication Union & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",3,3,2,2
+Environmental,"Only 22.3% of 2022 e-waste was documented as properly collected and recycled, leaving recoverable materials and pollution risks unaddressed.","International Telecommunication Union & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",3,3,3,2
+Environmental,"Discarded electronics may contain hazardous substances such as mercury, creating health and environmental risks when poorly managed.","International Telecommunication Union & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",3,3,2,2
+Political,"The Philippines has a dedicated National Cybersecurity Plan for 2023-2028, making cyber resilience an explicit national policy priority.","Department of Information and Communications Technology. (2023). National cybersecurity plan 2023-2028. https://cms-cdn.e.gov.ph/DICT/pdf/NCSP-2023-2028-FINAL-DICT.pdf",4,4,3,4
+Political,"The Philippine National Privacy Commission's 2025 advisory sets guidelines on privacy engineering across system life-cycle processes.","National Privacy Commission. (2025). NPC Advisory No. 2025-02: Guidelines on privacy engineering in systems life cycle processes. https://privacy.gov.ph/wp-content/uploads/2025/12/NPC_Advisory2025-02.pdf",5,4,3,4
+Political,"The World Bank's GovTech index assesses core government systems, online services, citizen engagement, and digital-government enablers.","Dener, C., Nii-Aponsah, H., Ghunney, L. E., & Johns, K. D. (2021). GovTech maturity index: The state of public sector digital transformation. World Bank. https://openknowledge.worldbank.org/handle/10986/36233",3,3,3,2
+Political,"GovTech programs aim to improve government efficiency and the access to and quality of public services through digital transformation.","Dener, C., Nii-Aponsah, H., Ghunney, L. E., & Johns, K. D. (2021). GovTech maturity index: The state of public sector digital transformation. World Bank. https://openknowledge.worldbank.org/handle/10986/36233",3,3,3,2
+Political,"OECD identifies policymakers as important in helping SMEs adapt their processes and culture to digitalization, with approaches varying across jurisdictions.","OECD. (2021). The digital transformation of SMEs. OECD Publishing. https://doi.org/10.1787/bdb9256a-en",4,4,3,3
+Legal,"The Data Privacy Act requires transparent, legitimate, proportionate processing and a lawful basis for personal-information processing (Secs. 11-12).","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Legal,"The Act requires reasonable organizational, physical, and technical safeguards and notification of qualifying breaches (Sec. 20).","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Legal,"Data subjects have rights that include access, correction, erasure or blocking, and data portability (Secs. 16 and 18).","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",4,4,2,4
+Legal,"A personal information controller remains accountable for information transferred to third parties, including processors (Secs. 14 and 21).","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Legal,"The Act sets access restrictions for sensitive government information and responsibilities for government contractors handling it (Secs. 23-24).","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",4,4,2,4
+Ethical,"The ILO warns that new ways of collecting and processing worker data create risks that require protections specific to workers' personal information.","International Labour Organization. (1997). Protection of workers' personal data: An ILO code of practice. https://www.ilo.org/resource/other/protection-workers%E2%80%99-personal-data",5,5,3,4
+Ethical,"The ILO code can inform enterprise policies and practical measures for protecting workers' personal data, although it is nonbinding guidance.","International Labour Organization. (1997). Protection of workers' personal data: An ILO code of practice. https://www.ilo.org/resource/other/protection-workers%E2%80%99-personal-data",4,4,2,3
+Ethical,"NIST's voluntary privacy framework helps organizations identify and manage privacy risk while protecting individuals.","Anderson, M. (2026). NIST Privacy Framework 1.1 (NIST CSWP 40). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.CSWP.40",5,5,3,4
+Ethical,"The World Bank recommends data-governance rules that enable value and equitable access while fostering trust that people will not be harmed by misuse.","World Bank. (2021). World development report 2021: Data for better lives. https://www.worldbank.org/en/publication/wdr2021",5,5,3,4
+Ethical,"The Data Privacy Act recognizes privacy as a fundamental human right while balancing information flows that support innovation and growth.","Republic of the Philippines. (2012). Data Privacy Act of 2012 (Republic Act No. 10173). https://privacy.gov.ph/data-privacy-act/",5,5,2,4
+```
